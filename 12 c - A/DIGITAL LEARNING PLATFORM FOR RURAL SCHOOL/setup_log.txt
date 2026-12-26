@@ -1,0 +1,19 @@
+
+> digital-learning-platform@1.0.0 install-all
+> npm install && cd server && npm install && cd ../client && npm install
+
+
+up to date in 1s
+
+7 packages are looking for funding
+  run `npm fund` for details
+
+up to date in 2m
+
+22 packages are looking for funding
+  run `npm fund` for details
+
+up to date in 1m
+
+274 packages are looking for funding
+  run `npm fund` for details
